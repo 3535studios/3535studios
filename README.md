@@ -17,6 +17,8 @@ The project offers a close look at work I care about:
 
 [Install the theme](https://wordpress.org/themes/reunionary/) · [Browse released source](https://themes.trac.wordpress.org/browser/reunionary) · [Release history](https://themes.trac.wordpress.org/log/reunionary)
 
+[Read the engineering case study](https://github.com/3535studios/3535studios/blob/main/Reunionary_Engineering_Case_Study.md) — preserving homepage choices and user customizations.
+
 ## Engineering background
 
 | Area | Experience and tools |
